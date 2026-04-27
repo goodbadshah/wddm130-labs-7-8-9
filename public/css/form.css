@@ -1,0 +1,232 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap");
+
+body {
+  background-color: #fafafa;
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  width: 960px;
+  margin: 40px auto;
+}
+
+.w50 {
+  width: 48%;
+  float: left;
+  margin: 1%;
+}
+
+.clear {
+  clear: both;
+}
+
+#errors {
+  color: #b71c1c;
+  background-color: #ffebee;
+  border: 1px solid #ef9a9a;
+  border-radius: 8px;
+  padding: 12px;
+  text-align: center;
+}
+
+form, .formData {
+  width: 400px;
+  background-color: #fff;
+  border: 1px solid #ffcdd2;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  padding: 30px;
+  margin: 40px auto;
+}
+
+label {
+  width: 160px;
+  display: inline-block;
+}
+
+input:not([type="radio"]), select {
+  font-size: 14px;
+  font-family: "Roboto", sans-serif;
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+input:not([type="radio"]) {
+  width: 175px;
+  height: 34px;
+  margin-bottom: 10px;
+}
+
+select {
+  width: 190px;
+  margin-top: 8px;
+}
+
+input[type="submit"] {
+  width: 100%;
+  font-size: 16px;
+  font-family: "Roboto", sans-serif;
+  background-color: #e53935;
+  color: white;
+  border: none;
+  padding: 10px;
+  height: 45px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background-color: #c62828;
+}
+
+.top_menu {
+  background-color: #b71c1c;
+  border-radius: 8px;
+}
+
+.top_menu ul {
+  list-style-type: none;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.top_menu ul li {
+  display: inline-block;
+  width: 130px;
+}
+
+.top_menu ul li:hover {
+  background-color: #c62828;
+}
+
+.top_menu ul li a {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 12px 0;
+  display: block;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border: 1px solid #ffcdd2;
+  margin-top: 20px;
+}
+
+table thead {
+  background-color: #e53935;
+  color: white;
+}
+
+table th, table td {
+  padding: 12px 15px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+table tbody tr:nth-child(even) {
+  background-color: #fff5f5;
+}
+
+table tbody tr:hover {
+  background-color: #ffebee;
+}
+
+header {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.loggin {
+  width: 600px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+}
+
+.loggin form {
+  width: 350px;
+}
+
+.loggin fieldset {
+  border: 1px solid #ffcdd2;
+  border-radius: 10px;
+  padding: 24px 28px;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.loggin legend {
+  font-size: 20px;
+  font-weight: bold;
+  color: #b71c1c;
+  padding: 0 8px;
+}
+
+.loggin form div {
+  margin-bottom: 14px;
+}
+
+.loggin form div label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.loggin form div input[type="text"],
+.loggin form div input[type="password"] {
+  width: 100%;
+  box-sizing: border-box;
+  height: 36px;
+  font-size: 14px;
+  font-family: "Roboto", sans-serif;
+  padding: 6px 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.loggin form div input[type="submit"],
+.loggin form div input[type="reset"] {
+  width: 48%;
+  font-size: 14px;
+  font-family: "Roboto", sans-serif;
+  border: none;
+  padding: 10px;
+  height: 42px;
+  border-radius: 5px;
+  cursor: pointer;
+  color: white;
+}
+
+.loggin form div input[type="submit"] {
+  background-color: #e53935;
+  margin-right: 4%;
+}
+
+.loggin form div input[type="reset"] {
+  background-color: #757575;
+}
+
+#error {
+  color: #c62828;
+  font-size: 13px;
+  margin: 4px 0 0;
+}
+
+.btn {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-size: 13px;
+  color: white;
+}
+
+.btn-update {
+  background-color: #e53935;
+}
+
+.btn-delete {
+  background-color: #b71c1c;
+}
